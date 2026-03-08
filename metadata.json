@@ -1,0 +1,8 @@
+{
+  "name": "Nexus Games Hub",
+  "description": "A premium, unblocked games portal with a built-in creative video lab.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "slope",
+    "title": "Slope",
+    "description": "A fast-paced 3D running game. Control a ball rolling down a steep slope.",
+    "thumbnail": "https://picsum.photos/seed/slope/400/225",
+    "url": "https://slope-game.github.io/"
+  },
+  {
+    "id": "tunnel-rush",
+    "title": "Tunnel Rush",
+    "description": "Navigate through a colorful tunnel at high speeds, avoiding obstacles.",
+    "thumbnail": "https://picsum.photos/seed/tunnel/400/225",
+    "url": "https://tunnelrush.github.io/"
+  },
+  {
+    "id": "retro-bowl",
+    "title": "Retro Bowl",
+    "description": "The perfect game for the armchair quarterback to finally prove a point.",
+    "thumbnail": "https://picsum.photos/seed/football/400/225",
+    "url": "https://game316009.konggames.com/gamefileproxy/getfile/316009/22/index.html"
+  },
+  {
+    "id": "bitlife",
+    "title": "BitLife",
+    "description": "A text-based life simulator where you make choices from birth to death.",
+    "thumbnail": "https://picsum.photos/seed/life/400/225",
+    "url": "https://bitlifeonline.github.io/"
+  },
+  {
+    "id": "geometry-dash",
+    "title": "Geometry Dash",
+    "description": "Jump and fly your way through danger in this rhythm-based action platformer!",
+    "thumbnail": "https://picsum.photos/seed/geometry/400/225",
+    "url": "https://geometrydash.io/"
+  },
+  {
+    "id": "cookie-clicker",
+    "title": "Cookie Clicker",
+    "description": "The original idle game where you bake an absurd amount of cookies.",
+    "thumbnail": "https://picsum.photos/seed/cookie/400/225",
+    "url": "https://orteil.dashnet.org/cookieclicker/"
+  }
+]
